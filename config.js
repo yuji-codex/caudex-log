@@ -1,2 +1,6 @@
-// 公開可能な URL と Publishable Key のみ。秘密鍵は絶対に書かない。
-window.CAUDEX_CONFIG={url:'',key:'',enableAI:false,autoAI:false};
+window.CAUDEX_CONFIG={
+  url:"https://ismfpirzkpnuvokwnlze.supabase.co",
+  key:"sb_publishable_BMHihcFefv10OALYXE40YA_LT4qMfP7",
+  enableAI:false,
+  autoAI:false
+};
